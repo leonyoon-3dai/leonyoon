@@ -1,40 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 740 456" width="740" height="456">
-<title id="title">BEHAVIOR policy adaptation and evaluation</title>
-<desc id="desc">Offline, expert demonstrations train the EXPO-RT action editor and value model. During rollouts, the frozen π0.5-based Ilia policy proposes action chunks from RGB and robot state. A value model ranks original and residual-edited candidates. The selected action executes in OmniGibson.</desc>
-<defs><marker id="arrow-teal" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L7 4L1 7" fill="none" stroke="#09625D" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></marker><marker id="arrow-blue" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L7 4L1 7" fill="none" stroke="#2C5878" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></marker><marker id="arrow-amber" viewBox="0 0 8 8" markerWidth="7" markerHeight="7" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L7 4L1 7" fill="none" stroke="#88561F" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></marker></defs>
-<rect width="740" height="456" rx="12" fill="#F8FAFB"/>
-<g font-family="Inter, Arial, DejaVu Sans, sans-serif">
-<text x="28" y="41" text-anchor="start" font-size="23" font-weight="700" fill="#17354B">Offline policy adaptation</text>
-<rect x="28" y="57" width="252" height="47" rx="8" fill="#FFFFFF" stroke="#B8C8D1" stroke-width="1.3"/>
-<text x="154" y="86" text-anchor="middle" font-size="18" font-weight="600" fill="#17293A">Expert demonstrations</text>
-<rect x="344" y="57" width="368" height="47" rx="8" fill="#E1F2EE" stroke="#8FBDB3" stroke-width="1.3"/>
-<text x="528" y="86" text-anchor="middle" font-size="17.3" font-weight="650" fill="#09625D">Train EXPO-RT editor and value model</text>
-<path d="M283 81H338" fill="none" stroke="#09625D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-teal)"/>
-<path d="M28 124H712" stroke="#C9D3D9" stroke-width="1.3"/>
-<text x="28" y="162" text-anchor="start" font-size="23" font-weight="700" fill="#17354B">Submitted policy</text>
-<rect x="28" y="179" width="295" height="65" rx="8" fill="#FFFFFF" stroke="#B8C8D1" stroke-width="1.3"/>
-<text x="175.5" y="209.5" text-anchor="middle" font-size="19" font-weight="650" fill="#17293A">RGB + robot state</text>
-<text x="175.5" y="231.5" text-anchor="middle" font-size="15.6" font-weight="400" fill="#3A5265">Policy observations</text>
-<rect x="414" y="179" width="298" height="65" rx="8" fill="#17354B" stroke="#17354B" stroke-width="1.3"/>
-<text x="563.0" y="209.5" text-anchor="middle" font-size="19" font-weight="650" fill="#FFFFFF">Frozen π0.5 / Ilia</text>
-<text x="563.0" y="231.5" text-anchor="middle" font-size="15.6" font-weight="400" fill="#DBE6EC">Propose action chunks</text>
-<path d="M327 211H408" fill="none" stroke="#2C5878" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
-<rect x="28" y="285" width="295" height="59" rx="8" fill="#FFFFFF" stroke="#B8C8D1" stroke-width="1.3"/>
-<text x="175.5" y="312.5" text-anchor="middle" font-size="18" font-weight="650" fill="#17293A">Original actions</text>
-<text x="175.5" y="334.5" text-anchor="middle" font-size="15.6" font-weight="400" fill="#3A5265">Retain base candidates</text>
-<rect x="414" y="285" width="298" height="59" rx="8" fill="#EAF2F8" stroke="#A5BFD1" stroke-width="1.3"/>
-<text x="563.0" y="312.5" text-anchor="middle" font-size="18" font-weight="650" fill="#204B69">Edited actions</text>
-<text x="563.0" y="334.5" text-anchor="middle" font-size="15.6" font-weight="400" fill="#3B5A70">Apply EXPO-RT residuals</text>
-<path d="M563 247V263H176V280" fill="none" stroke="#2C5878" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
-<path d="M563 263V280" fill="none" stroke="#2C5878" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
-<rect x="28" y="379" width="295" height="64" rx="8" fill="#E1F2EE" stroke="#8FBDB3" stroke-width="1.3"/>
-<text x="175.5" y="409.0" text-anchor="middle" font-size="18.5" font-weight="650" fill="#075953">Rank candidates</text>
-<text x="175.5" y="431.0" text-anchor="middle" font-size="15.2" font-weight="400" fill="#285A56">Score with EXPO-RT value model</text>
-<rect x="414" y="379" width="298" height="64" rx="8" fill="#FFFFFF" stroke="#B8C8D1" stroke-width="1.3"/>
-<text x="563.0" y="409.0" text-anchor="middle" font-size="18.5" font-weight="650" fill="#17293A">OmniGibson rollout</text>
-<text x="563.0" y="431.0" text-anchor="middle" font-size="15.2" font-weight="400" fill="#3A5265">Execute the selected action</text>
-<path d="M176 348V374" fill="none" stroke="#2C5878" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
-<path d="M563 348V361H201V374" fill="none" stroke="#2C5878" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
-<path d="M327 411H408" fill="none" stroke="#09625D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-teal)"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="211" viewBox="0 0 720 211" role="img" aria-labelledby="title desc">
+  <title id="title">BEHAVIOR challenge policy with offline EXPO-RT adaptation</title>
+  <desc id="desc">Expert demonstrations train an EXPO-RT residual action editor and value model offline. During rollout, the frozen π0.5 policy takes RGB images and robot state and proposes action chunks. The value model ranks the original and edited candidates and sends the selected action to OmniGibson.</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#222"/>
+    </marker>
+  </defs>
+  <rect width="720" height="211" fill="#fff"/>
+  <g font-family="Times New Roman, Liberation Serif, Times, serif" fill="#171717" text-anchor="middle">
+    <text x="459" y="28" font-size="20" font-style="italic">Expert demonstrations (offline EXPO-RT training)</text>
+    <g stroke="#222" stroke-width="1.25" stroke-dasharray="5 4" fill="none" marker-end="url(#tip)">
+      <path d="M459 37 H342 V59"/>
+      <path d="M459 37 H585 V109"/>
+    </g>
+    <text x="111" y="81" font-size="18" font-style="italic">RGB + robot state</text>
+    <g stroke="#222" stroke-width="1.4" fill="none">
+      <rect x="25" y="111" width="172" height="45"/>
+      <rect x="254" y="61" width="176" height="42"/>
+      <rect x="502" y="111" width="193" height="45"/>
+      <path d="M111 88 V109" marker-end="url(#tip)"/>
+      <path d="M197 134 H500" marker-end="url(#tip)"/>
+      <path d="M223 134 V82 H252" marker-end="url(#tip)"/>
+      <path d="M430 82 H470 V121 H500" marker-end="url(#tip)"/>
+      <path d="M598 156 V176" marker-end="url(#tip)"/>
+    </g>
+    <circle cx="223" cy="134" r="2.6" fill="#222"/>
+    <g font-size="21">
+      <text x="111" y="140">Frozen π0.5 policy</text>
+      <text x="342" y="89">Residual editor</text>
+      <text x="598" y="140">Value-based ranking</text>
+    </g>
+    <text x="348" y="157" font-size="18" font-style="italic">original candidates</text>
+    <text x="598" y="196" font-size="19">Action to OmniGibson</text>
+  </g>
 </svg>

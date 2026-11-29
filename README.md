@@ -6,7 +6,7 @@
 
 - **Agentic robotics** — Build robot agents that choose actions from camera views and robot state, then check what actually moved before deciding what to do next.
 - **Recursive self-improvement** — Use that feedback to reproduce failures, test recovery actions, and turn verified recoveries into demonstrations for the next round of training.
-- **VLA fine-tuning with reinforcement learning** — My goal is to combine imitation learning and RL to improve vision-language-action (VLA) policies, then test whether the gains hold under new conditions.
+- **VLA fine-tuning with reinforcement learning** — Adapt pretrained vision-language-action policies with behavior cloning and offline reinforcement learning, then evaluate task success from held-out initial states.
 
 ## 2026 | PhyRC 2027 Phase 1 — Cooperative Robot Dressing
 

@@ -28,14 +28,21 @@
 
 ## 2026 | BEHAVIOR-1K Challenge — Learning Household Manipulation
 
-![Rollout frames from three household manipulation tasks in OmniGibson](assets/behavior-rollouts.jpg)
+![R1 Pro and synchronized head and wrist views from a trash-picking rollout. The policy takes three RGB views and 61 robot-state values and returns 23 controls.](assets/behavior-robot-task.jpg)
+
+![Three household tasks in OmniGibson. An expert demonstration shows a robot reaching for a plate in a kitchen. The submitted policy attempts to put away decorations in a living room and set mousetraps in a bathroom.](assets/behavior-rollouts.jpg)
 
 - Fine-tuned a π0.5-based VLA policy with **behavior cloning** on expert demonstrations. Compared small corrections to the model’s proposed actions with selecting actions by predicted value.
 - Kept the base policy frozen in the challenge submission. Trained an **EXPO-RT** action editor and value model offline, ranked original and edited actions, and evaluated the selected actions in OmniGibson against task goals.
 
+<details>
+<summary>How the policy selects an action</summary>
+
 ![Expert demonstrations train the EXPO-RT editor and value model offline. At rollout, the value model ranks original and edited actions from a frozen VLA.](assets/behavior-policy.svg)
 
-[Research repository](https://github.com/leonyoon-3dai/behavior-submission-2026) / [Official challenge](https://behavior.stanford.edu/challenge/index.html)
+</details>
+
+[Research repository](https://github.com/leonyoon-3dai/behavior-submission-2026) / [Official challenge](https://behavior.stanford.edu/challenge/index.html) / [Figure sources](assets/behavior-figure-sources.md)
 
 ## 2026 | OmniSkill — Reproducible Robot Simulation
 

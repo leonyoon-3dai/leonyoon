@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="428" height="544" viewBox="0 0 428 544" role="img" aria-labelledby="title desc">
+<title id="title">Research direction from prior projects through recursive self-improvement to agentic robotics</title>
+<desc id="desc">Spatial perception, multimodal agents, and robot policy learning inform an experimental loop that replays failures, verifies recoveries, and retrains a policy. The goal is a robot agent that acts, checks the outcome, and adapts its next action.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="6.8" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#536470"/></marker></defs>
+<rect width="428" height="544" fill="#faf9f6"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="23" y="34" font-size="15" font-weight="bold" fill="#4a535a">Prior projects</text>
+<text x="23" y="71" font-size="20" font-weight="normal" fill="#22272b">XR and 3D reconstruction</text>
+<circle cx="345" cy="64" r="3.4" fill="#536470"/>
+<path d="M345 64H377" fill="none" stroke="#536470" stroke-width="1.5"/>
+<text x="23" y="105" font-size="20" font-weight="normal" fill="#22272b">Generative AI and tool use</text>
+<circle cx="345" cy="98" r="3.4" fill="#536470"/>
+<path d="M345 98H377" fill="none" stroke="#536470" stroke-width="1.5"/>
+<text x="23" y="139" font-size="20" font-weight="normal" fill="#22272b">Simulation and VLA fine-tuning</text>
+<circle cx="345" cy="132" r="3.4" fill="#536470"/>
+<path d="M345 132H377" fill="none" stroke="#536470" stroke-width="1.5"/>
+<path d="M377 64V167H42V193" fill="none" stroke="#536470" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="23" y="225" font-size="15" font-weight="bold" fill="#4a535a">Method under study</text>
+<text x="23" y="265" font-size="23" font-weight="bold" fill="#22272b">Recursive Self-Improvement (RSI)</text>
+<text x="23" y="299" font-size="18" font-weight="normal" fill="#4a535a">Replay failures. Verify recoveries.</text>
+<text x="23" y="326" font-size="18" font-weight="normal" fill="#4a535a">Retrain and test the policy.</text>
+<path d="M42 345V391" fill="none" stroke="#536470" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="23" y="424" font-size="15" font-weight="bold" fill="#4a535a">Research goal</text>
+<text x="23" y="465" font-size="30" font-weight="bold" fill="#22272b">Agentic Robotics</text>
+<text x="23" y="500" font-size="18" font-weight="normal" fill="#4a535a">Choose an action, observe its effect,</text>
+<text x="23" y="525" font-size="18" font-weight="normal" fill="#4a535a">and adapt.</text>
+</g>
+</svg>

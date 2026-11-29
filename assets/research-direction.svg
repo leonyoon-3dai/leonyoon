@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="227" viewBox="0 0 1000 227" role="img" aria-labelledby="title desc">
+<title id="title">Research direction from prior projects through recursive self-improvement to agentic robotics</title>
+<desc id="desc">Spatial perception, multimodal agents, and robot policy learning inform an experimental loop that replays failures, verifies recoveries, and retrains a policy. The goal is a robot agent that acts, checks the outcome, and adapts its next action.</desc>
+<defs><marker id="arrow" viewBox="0 0 8 8" refX="6.8" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L7 4L0 8Z" fill="#536470"/></marker></defs>
+<rect width="1000" height="227" fill="#faf9f6"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="24" y="30" font-size="15" font-weight="bold" fill="#4a535a">Prior projects</text>
+<text x="437" y="30" font-size="15" font-weight="bold" fill="#4a535a">Method under study</text>
+<text x="766" y="30" font-size="15" font-weight="bold" fill="#4a535a">Research goal</text>
+<text x="24" y="74" font-size="21" font-weight="normal" fill="#22272b">XR and 3D reconstruction</text>
+<circle cx="339" cy="68" r="3.4" fill="#536470"/>
+<path d="M339 68H373" fill="none" stroke="#536470" stroke-width="1.5"/>
+<text x="24" y="126" font-size="21" font-weight="normal" fill="#22272b">Generative AI and tool use</text>
+<circle cx="339" cy="120" r="3.4" fill="#536470"/>
+<path d="M339 120H373" fill="none" stroke="#536470" stroke-width="1.5"/>
+<text x="24" y="178" font-size="21" font-weight="normal" fill="#22272b">Simulation and VLA fine-tuning</text>
+<circle cx="339" cy="172" r="3.4" fill="#536470"/>
+<path d="M339 172H373" fill="none" stroke="#536470" stroke-width="1.5"/>
+<path d="M373 68V172" fill="none" stroke="#536470" stroke-width="1.5"/>
+<path d="M373 120H423" fill="none" stroke="#536470" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="437" y="93" font-size="27" font-weight="bold" fill="#22272b">Recursive</text>
+<text x="437" y="126" font-size="23" font-weight="bold" fill="#22272b">Self-Improvement (RSI)</text>
+<text x="437" y="162" font-size="16" font-weight="normal" fill="#4a535a">Replay failures. Verify recoveries.</text>
+<text x="437" y="184" font-size="16" font-weight="normal" fill="#4a535a">Retrain and test the policy.</text>
+<path d="M706 120H749" fill="none" stroke="#536470" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="766" y="93" font-size="30" font-weight="bold" fill="#22272b">Agentic</text>
+<text x="766" y="128" font-size="30" font-weight="bold" fill="#22272b">Robotics</text>
+<text x="766" y="162" font-size="16" font-weight="normal" fill="#4a535a">Choose an action, observe</text>
+<text x="766" y="184" font-size="16" font-weight="normal" fill="#4a535a">its effect, and adapt.</text>
+</g>
+</svg>

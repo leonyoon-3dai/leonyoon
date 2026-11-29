@@ -17,12 +17,9 @@
 
 ![The implemented GPT-6.2 observation and action loop, followed by a planned experiment that learns from verified recoveries](assets/phyrc-research.svg)
 
-<details>
-<summary>Watch the two robots handle the garment</summary>
+### Watch the two robots handle the garment
 
 ![A multi-camera recording of one robot supporting the fabric while the other approaches it](assets/phyrc-dressing.gif)
-
-</details>
 
 [Research repository](https://github.com/leonyoon-3dai/PhyRC_2027_phase1) / [Official challenge](https://emprise.cs.cornell.edu/phyrc/challenge-2027/)
 
@@ -35,12 +32,9 @@
 - Fine-tuned a π0.5-based VLA policy with **behavior cloning** on expert demonstrations. Compared small corrections to the model’s proposed actions with selecting actions by predicted value.
 - Kept the base policy frozen in the challenge submission. Trained an **EXPO-RT** action editor and value model offline, ranked original and edited actions, and evaluated the selected actions in OmniGibson against task goals.
 
-<details>
-<summary>How the policy selects an action</summary>
+### How the policy selects an action
 
 ![Expert demonstrations train the EXPO-RT editor and value model offline. At rollout, the value model ranks original and edited actions from a frozen VLA.](assets/behavior-policy.svg)
-
-</details>
 
 [Research repository](https://github.com/leonyoon-3dai/behavior-submission-2026) / [Official challenge](https://behavior.stanford.edu/challenge/index.html) / [Figure sources](assets/behavior-figure-sources.md)
 

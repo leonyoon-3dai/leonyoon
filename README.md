@@ -15,6 +15,8 @@ Physical AI researcher working on 3D perception and robot learning.
 
 ### 2026 | PhyRC 2027 Phase 1 — Cooperative Robot Dressing
 
+<sub>ICRA 2027 Workshop (planned for Phase 2)</sub>
+
 - In the Physical Robot Caregiving Challenge, two Stretch 4 robots dress a seated manikin in Isaac Sim. Both hands must pass through separate sleeves and the head through the neckline.
 
 <p align="center">
@@ -28,6 +30,8 @@ Physical AI researcher working on 3D perception and robot learning.
 [Research repository](https://github.com/leonyoon-3dai/PhyRC_2027_phase1) / [Official challenge](https://emprise.cs.cornell.edu/phyrc/challenge-2027/) / [Camera stills](assets/phyrc-views.jpg)
 
 ### 2026 | BEHAVIOR-1K Challenge — Learning Household Manipulation
+
+<sub>CoRL 2026 Workshop</sub>
 
 - Stanford’s BEHAVIOR Challenge tests 100 household tasks in OmniGibson. The R1 Pro navigates furnished rooms and uses both arms for jobs such as putting away decorations.
 

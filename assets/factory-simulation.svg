@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="title desc" width="448" height="256" viewBox="0 0 448 256">
+<title id="title">Industrial digital twins</title><desc id="desc">CAD and 3D assets become SimReady OpenUSD assets. Omniverse simulates equipment and sensors. Asset Administration Shell captures asset information, and WebRTC streams the view.</desc>
+<rect x="0" y="0" width="448" height="256" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="15" y="26" fill="#1e292f" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" font-size="21" letter-spacing="0" text-anchor="start">Equipment simulation</text>
+<path d="M24 57V217" stroke="#175f68" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" fill="none"/>
+<circle cx="24" cy="55" r="5" fill="#175f68" stroke="#fff" stroke-width="1.2"/>
+<text x="43" y="61" fill="#1e292f" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" letter-spacing="0" text-anchor="start">SimReady assets</text>
+<text x="43" y="82" fill="#44535a" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" font-size="16" letter-spacing="0" text-anchor="start">CAD geometry and OpenUSD materials</text>
+<circle cx="24" cy="109" r="5" fill="#175f68" stroke="#fff" stroke-width="1.2"/>
+<text x="43" y="115" fill="#1e292f" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" letter-spacing="0" text-anchor="start">NVIDIA Omniverse</text>
+<text x="43" y="136" fill="#44535a" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" font-size="16" letter-spacing="0" text-anchor="start">Equipment physics and simulated sensors</text>
+<circle cx="24" cy="163" r="5" fill="#175f68" stroke="#fff" stroke-width="1.2"/>
+<text x="43" y="169" fill="#1e292f" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" letter-spacing="0" text-anchor="start">Asset Administration Shell</text>
+<text x="43" y="190" fill="#44535a" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" font-size="16" letter-spacing="0" text-anchor="start">Equipment properties and operating state</text>
+<circle cx="24" cy="217" r="5" fill="#175f68" stroke="#fff" stroke-width="1.2"/>
+<text x="43" y="223" fill="#1e292f" font-weight="700" font-family="Arial, Liberation Sans, sans-serif" font-size="17.5" letter-spacing="0" text-anchor="start">WebRTC</text>
+<text x="43" y="244" fill="#44535a" font-weight="400" font-family="Arial, Liberation Sans, sans-serif" font-size="16" letter-spacing="0" text-anchor="start">Interactive 3D view in the browser</text>
+</svg>

@@ -110,8 +110,6 @@
 
 ### 2021–2026 | RECON Labs — 3D Reconstruction and Multimodal Agents
 
-[RECON Labs products](https://en.reconlabs.ai/solution-business/) &nbsp; / &nbsp; [GenPresso](https://genpresso.ai/en)
-
 - Led the research team behind **3DPresso**, a service for reconstructing 3D models from smartphone videos.
 - Compared **NeRF and 3D Gaussian Splatting** for reconstruction quality and computational efficiency.
 - Integrated camera pose validation and textured mesh generation into the production pipeline.
@@ -121,7 +119,7 @@
   <img src="assets/genpresso-platform.jpg" width="324" alt="GenPresso workspace for generating and editing visual assets.">
 </p>
 
-- Built a **GenPresso** agent that selected image and 3D generation tools and reused outputs across edits.
+- Prototyped a canvas-based agentic system for **GenPresso** to support content creation.
 - Developed virtual try-on features for **FashionSnap**.
 
 <sub>Product images courtesy of RECON Labs.</sub>
